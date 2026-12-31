@@ -1,0 +1,40 @@
+{
+  "name": "dsh-session-bar",
+  "version": "0.1.0",
+  "description": "Windows desktop top status bar for DeepSeek Harness: shows active sessions with abbreviated names and a green running light or blinking yellow interactive light, moving to screen center while waiting for interaction.",
+  "license": "MIT",
+  "type": "module",
+  "main": "index.js",
+  "files": [
+    "index.js",
+    "bar",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE",
+    "assets",
+    "screenshots.json"
+  ],
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "session",
+    "status-bar",
+    "windows",
+    "overlay"
+  ],
+  "os": [
+    "win32"
+  ],
+  "engines": {
+    "node": "^22.19.0 || >=24.5.0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "*",
+    "@deepseek-ai/schemastery": "*"
+  }
+}
